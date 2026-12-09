@@ -257,7 +257,7 @@ if(isset($_GET['logout'])){
         
          <div class="inputBox">
             <span>zip code</span>
-            <input type="text" placeholder="e.g. 123456" name="zip_code" value="<?php echo $fetch_edit['pincode']; ?>"  required>
+            <input type="text" placeholder="e.g. 123456" name="pin_code" value="<?php echo $fetch_edit['pincode']; ?>"  required>
          </div>
        
       </div>
